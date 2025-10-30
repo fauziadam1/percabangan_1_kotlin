@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Percabangan Kotlin"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:paddingBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/edtInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan angka/nilai"
+        android:inputType="number"/>
+
+    <Button
+        android:id="@+id/btnIf"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cek dengan IF"/>
+
+    <Button
+        android:id="@+id/btnIfElse"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cek dengan IF ELSE"/>
+
+    <Button
+        android:id="@+id/btnIfElseIf"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cek dengan IF ELSE-IF ELSE"/>
+
+    <Button
+        android:id="@+id/btnWhen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cek dengan WHEN"/>
+
+    <Button
+        android:id="@+id/btnWhenExpression"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cek dengan WHEN (Expression)"/>
+
+    <Button
+        android:id="@+id/btnWhenStatement"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cek dengan WHEN (Statement)"/>
+
+    <Button
+        android:id="@+id/btnWhenNoSubject"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cek dengan WHEN (No Subject)"/>
+
+    <TextView
+        android:id="@+id/txtResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hasil akan tampil di sini"
+        android:textSize="18sp"
+        android:paddingTop="20dp"
+        android:gravity="center"/>
+</LinearLayout>
